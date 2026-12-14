@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>โปรไฟล์ผลงาน</title>
+<meta name="description" content="ผลงานและโปรไฟล์ของ Apipor Srikomat นักพัฒนา เว็บไซต์ หุ่นยนต์ ROS และ EA บอทเทรด">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Apipor Srikomat | โปรไฟล์ผลงาน">
+<meta property="og:description" content="นักพัฒนา เว็บไซต์ หุ่นยนต์ ROS และ EA บอทเทรด · เหรียญทองหุ่นยนต์อาชีวศึกษาระดับชาติ">
+<meta property="og:image" content="https://ckp2003-lang.github.io/portfolio/images/award.jpg">
+<meta property="og:url" content="https://ckp2003-lang.github.io/portfolio/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="terminal.css">
+</head>
+<body class="bg-white text-neutral-800">
+
+<div id="progress"></div>
+<header class="sticky top-0 z-30 bg-white/90 backdrop-blur border-b border-neutral-100">
+  <div class="max-w-5xl mx-auto px-5 h-14 flex items-center justify-between">
+    <a href="#home" id="navName" class="font-semibold tracking-tight">ชื่อของคุณ</a>
+    <button id="menuBtn" class="md:hidden p-2 -mr-2" aria-label="เมนู">
+      <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h16M3 11h16M3 16h16"/></svg>
+    </button>
+    <nav id="nav" class="hidden md:flex gap-7 text-sm text-neutral-500">
+      <a href="#works" class="hover:text-neutral-900">ผลงาน</a>
+      <a href="#certs" class="hover:text-neutral-900">เกียรติบัตร</a>
+      <a href="#skills" class="hover:text-neutral-900">ทักษะ</a>
+      <a href="#contact" class="hover:text-neutral-900">ติดต่อ</a>
+    </nav>
+  </div>
+  <nav id="navMobile" class="hidden md:hidden border-t border-neutral-100 px-5 py-3 flex flex-col gap-3 text-sm text-neutral-600">
+    <a href="#works">ผลงาน</a><a href="#certs">เกียรติบัตร</a><a href="#skills">ทักษะ</a><a href="#contact">ติดต่อ</a>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="max-w-5xl mx-auto px-5 pt-16 pb-20 md:pt-28 md:pb-28">
+    <p id="heroRole" class="text-sm font-medium text-neutral-400 tracking-widest uppercase mb-4">[สายงานของคุณ]</p>
+<div class="flex items-center justify-between gap-6">
+    <h1 class="text-4xl md:text-6xl font-semibold leading-tight tracking-tight">
+      สวัสดีครับ ผม<br><span id="heroName" class="placeholder-text">[ชื่อของคุณ]</span>
+    </h1>
+      <div class="avatar-wrap" id="avatarWrap" aria-hidden="true">
+        <div class="glow"></div>
+        <div class="ring"></div>
+        <div class="avatar"><img src="images/profile.jpg" alt=""></div>
+        <span class="fchip c1">ROS · OpenCV</span>
+        <span class="fchip c2">เหรียญทอง ×2</span>
+        <span class="fchip c3">EA Bot</span>
+      </div>
+    </div>
+    <p id="heroBio" class="mt-6 max-w-xl text-neutral-500 leading-relaxed text-lg">
+      [ที่ว่างสำหรับแนะนำตัวสั้นๆ 1–2 ประโยค]
+    </p>
+    <p class="mt-4 text-lg font-medium h-8"><span id="typed"></span><span class="caret"></span></p>
+    <div id="heroStats" class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-2xl"></div>
+    <div class="mt-9 flex gap-3">
+      <a href="#works" class="btn-dark">ดูผลงาน</a>
+      <a href="#contact" class="btn-light">ติดต่อ</a>
+    </div>
+  </section>
+
+  <section id="works" class="bg-neutral-50 border-y border-neutral-100">
+    <div class="max-w-5xl mx-auto px-5 py-16 md:py-24">
+      <h2 class="section-title">ผลงาน</h2>
+      <div id="worksGrid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+    </div>
+  </section>
+
+  <section id="certs" class="max-w-5xl mx-auto px-5 py-16 md:py-24">
+    <h2 class="section-title">เกียรติบัตร</h2>
+    <a href="images/certificates.webp" target="_blank" rel="noopener" class="block rounded-2xl overflow-hidden border border-neutral-200 hover:shadow-lg transition">
+      <img src="images/certificates.webp" alt="เกียรติบัตรการอบรมจากสำนักงานคณะกรรมการการอาชีวศึกษา" loading="lazy" class="w-full h-auto">
+    </a>
+    <ul id="certList" class="mt-6 grid gap-3 sm:grid-cols-2 text-sm text-neutral-600"></ul>
+    <p class="mt-3 text-xs text-neutral-400">เกียรติบัตรจากสำนักงานคณะกรรมการการอาชีวศึกษา</p>
+  </section>
+
+  <section id="skills" class="max-w-5xl mx-auto px-5 py-16 md:py-24">
+    <h2 class="section-title">ทักษะ</h2>
+    <div id="skillsList" class="flex flex-wrap gap-3"></div>
+    <h3 class="mt-10 mb-4 text-sm font-medium text-neutral-400 tracking-widest uppercase">ภาษาที่ใช้</h3>
+    <div id="langList" class="flex flex-wrap gap-3"></div>
+  </section>
+
+  <section id="terminal" class="max-w-5xl mx-auto px-5 py-16 md:py-24">
+    <h2 class="section-title">ลองสั่งดู</h2>
+    <div class="win embed">
+      <div class="bar">
+        <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+        <span class="title">apipor@portfolio: ~</span>
+      </div>
+      <div id="screen" class="screen" aria-live="polite"></div>
+      <div class="chips" id="chips"></div>
+      <form id="form" class="prompt" autocomplete="off">
+        <label for="cmd" class="ps1">apipor@portfolio:~$</label>
+        <input id="cmd" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="พิมพ์คำสั่ง">
+      </form>
+    </div>
+  </section>
+
+  <section id="contact" class="bg-neutral-900 text-white">
+    <div class="max-w-5xl mx-auto px-5 py-16 md:py-24">
+      <h2 class="text-2xl md:text-3xl font-semibold mb-3">ติดต่อ</h2>
+      <p class="text-neutral-400 mb-8">สนใจร่วมงานหรืออยากคุยเพิ่มเติม ทักได้เลยครับ</p>
+      <div id="contactList" class="grid gap-3 sm:grid-cols-2 max-w-3xl"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="text-center text-xs text-neutral-400 py-6">
+  © <span id="year"></span> <span id="footName">ชื่อของคุณ</span>
+</footer>
+
+<div id="lightbox" class="lightbox" hidden aria-modal="true" role="dialog">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="ปิด">&times;</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="รูปก่อนหน้า">&#8249;</button>
+  <img id="lbImg" alt="">
+  <button class="lb-btn lb-next" id="lbNext" aria-label="รูปถัดไป">&#8250;</button>
+  <div id="lbCount" class="lb-count"></div>
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+<script type="module" src="terminal.js"></script>
+</body>
+</html>
